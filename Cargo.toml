@@ -1,0 +1,23 @@
+[package]
+name = "speech-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.44"
+chrono-tz = "0.10.4"
+grammers-client = "0.9"
+grammers-mtsender = { version = "0.9", features = ["proxy"] }
+grammers-session = "0.9"
+grammers-tl-types = "0.9"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "sync", "time"] }
+
+[patch.crates-io]
+grammers-client = { path = "grammers/grammers-client" }
+grammers-crypto = { path = "grammers/grammers-crypto" }
+grammers-mtproto = { path = "grammers/grammers-mtproto" }
+grammers-mtsender = { path = "grammers/grammers-mtsender" }
+grammers-session = { path = "grammers/grammers-session" }
+grammers-tl-gen = { path = "grammers/grammers-tl-gen" }
+grammers-tl-parser = { path = "grammers/grammers-tl-parser" }
+grammers-tl-types = { path = "grammers/grammers-tl-types" }
